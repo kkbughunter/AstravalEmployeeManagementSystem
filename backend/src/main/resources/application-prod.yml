@@ -1,0 +1,35 @@
+server:
+  port: 8085
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/databse_prod
+    username: postgres
+    password: root@USER25
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+      hibernate:
+          ddl-auto: update # Options: none, validate, update, create, create-drop
+      show-sql: true
+      properties:
+          hibernate:
+            dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  mail:
+    properties:
+      mail:
+        smtp:
+          starttls:
+            enable: 'true'
+          auth: 'true'
+    host: smtp.gmail.com
+    username: karthikeyan.aas@gmail.com
+    password: sbbh oaxk ngxl tfqy
+    port: '587'
+    
+upload:
+  path: /var/www/businesscube/uploads
+
+frontend:
+  url: https://emss.astraval.com
